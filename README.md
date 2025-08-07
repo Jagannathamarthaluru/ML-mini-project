@@ -40,11 +40,10 @@ This project implements AI-driven predictive maintenance for vehicles, leveragin
 
 ## Contributors
 
-- Dharshan A
-- Pravin R F
-- Rishikaandh Devadoss
-- Abinayaa M K
+- Ruthwik.K
+- Sai Pravas.v
+
 
 ## Contact
 
-For questions or inquiries, please contact dharshanathi21@gmail.com.
+For questions or inquiries, please contact jagannathamarthaluru@gmail.com.
